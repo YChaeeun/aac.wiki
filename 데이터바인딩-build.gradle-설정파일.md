@@ -80,15 +80,4 @@ Build 할 때 뜬 노란색 경고 세모 너무 거슬린다
 
 w: [kapt] Incremental annotation processing requested, but support is disabled because the following processors are not incremental: android.databinding.annotationprocessor.ProcessDataBinding (DYNAMIC).
 
-바인딩할 때 코드를 고쳤더니 경고문이 더이상 나오지 않았음!!
 
-```kotlin
-// 원래 코드
-//        val item = ItemModel("data", 11)
-//        binding.setVariable(BR.item, item)
-//        binding.executePendingBindings()
-
-// 바꾼 코드
-binding.item = ItemModel("data", 11)
-
-```
